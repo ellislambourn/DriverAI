@@ -1,0 +1,9 @@
+None None None None None None None None None None None None None None None None
+None bendyR&D straightHorizontal straightHorizontal straightHorizontal straightHorizontal bendyL&D None None None None None None None None None
+None straightVertical None None None None straightVertical None None None None None None None None None
+None straightVertical None None None None finishVertical None None None None None None None None None
+None straightVertical None None None None straightVertical None None None None None None None None None
+None straightVertical None None None None straightVertical None None None None None None None None None
+None bendyR&U straightHorizontal straightHorizontal straightHorizontal straightHorizontal bendyL&U None None None None None None None None None
+None None None None None None None None None None None None None None None None
+None None None None None None None None None None None None None None None None

@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Windows junk
+desktop.ini
+
+# ML models
+*.pth
